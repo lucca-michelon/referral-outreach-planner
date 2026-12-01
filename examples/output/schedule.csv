@@ -1,0 +1,676 @@
+advisor,month,week,client_id,aum,aum_rank,touch,type
+Ana (Advisor 1),2027-01,1,A1-C012,288233.28,91,1,first ask
+Ana (Advisor 1),2027-01,1,A1-C062,296863.75,87,1,first ask
+Ana (Advisor 1),2027-01,2,A1-C040,290204.98,90,1,first ask
+Ana (Advisor 1),2027-01,2,A1-C132,298343.36,86,1,first ask
+Ana (Advisor 1),2027-01,3,A1-C029,291321.67,89,1,first ask
+Ana (Advisor 1),2027-01,3,A1-C024,308917.7,85,1,first ask
+Ana (Advisor 1),2027-01,4,A1-C047,293708.82,88,1,first ask
+Ana (Advisor 1),2027-01,4,A1-C102,311977.85,84,1,first ask
+Ana (Advisor 1),2027-02,1,A1-C119,324299.64,83,1,first ask
+Ana (Advisor 1),2027-02,1,A1-C214,354785.93,79,1,first ask
+Ana (Advisor 1),2027-02,2,A1-C230,325467.17,82,1,first ask
+Ana (Advisor 1),2027-02,2,A1-C116,355044.7,78,1,first ask
+Ana (Advisor 1),2027-02,3,A1-C060,328881.68,81,1,first ask
+Ana (Advisor 1),2027-02,3,A1-C023,360563.4,77,1,first ask
+Ana (Advisor 1),2027-02,4,A1-C106,329889.0,80,1,first ask
+Ana (Advisor 1),2027-02,4,A1-C178,370639.32,76,1,first ask
+Ana (Advisor 1),2027-03,1,A1-C001,374191.39,75,1,first ask
+Ana (Advisor 1),2027-03,1,A1-C082,402403.84,71,1,first ask
+Ana (Advisor 1),2027-03,2,A1-C161,394197.27,74,1,first ask
+Ana (Advisor 1),2027-03,2,A1-C232,404297.26,70,1,first ask
+Ana (Advisor 1),2027-03,3,A1-C233,395492.34,73,1,first ask
+Ana (Advisor 1),2027-03,3,A1-C011,404745.46,69,1,first ask
+Ana (Advisor 1),2027-03,4,A1-C097,399206.56,72,1,first ask
+Ana (Advisor 1),2027-04,1,A1-C012,288233.28,91,2,follow-up
+Ana (Advisor 1),2027-04,1,A1-C062,296863.75,87,2,follow-up
+Ana (Advisor 1),2027-04,1,A1-C188,419042.05,67,1,first ask
+Ana (Advisor 1),2027-04,1,A1-C107,486398.8,63,1,first ask
+Ana (Advisor 1),2027-04,2,A1-C040,290204.98,90,2,follow-up
+Ana (Advisor 1),2027-04,2,A1-C132,298343.36,86,2,follow-up
+Ana (Advisor 1),2027-04,2,A1-C225,432799.44,66,1,first ask
+Ana (Advisor 1),2027-04,2,A1-C202,487002.48,62,1,first ask
+Ana (Advisor 1),2027-04,3,A1-C029,291321.67,89,2,follow-up
+Ana (Advisor 1),2027-04,3,A1-C024,308917.7,85,2,follow-up
+Ana (Advisor 1),2027-04,3,A1-C171,461932.85,65,1,first ask
+Ana (Advisor 1),2027-04,3,A1-C223,494788.48,61,1,first ask
+Ana (Advisor 1),2027-04,4,A1-C047,293708.82,88,2,follow-up
+Ana (Advisor 1),2027-04,4,A1-C102,311977.85,84,2,follow-up
+Ana (Advisor 1),2027-04,4,A1-C125,408011.21,68,1,first ask
+Ana (Advisor 1),2027-04,4,A1-C010,484320.89,64,1,first ask
+Ana (Advisor 1),2027-05,1,A1-C119,324299.64,83,2,follow-up
+Ana (Advisor 1),2027-05,1,A1-C214,354785.93,79,2,follow-up
+Ana (Advisor 1),2027-05,1,A1-C194,519571.33,59,1,first ask
+Ana (Advisor 1),2027-05,1,A1-C070,598711.91,55,1,first ask
+Ana (Advisor 1),2027-05,2,A1-C230,325467.17,82,2,follow-up
+Ana (Advisor 1),2027-05,2,A1-C116,355044.7,78,2,follow-up
+Ana (Advisor 1),2027-05,2,A1-C053,544567.48,58,1,first ask
+Ana (Advisor 1),2027-05,2,A1-C089,603732.0,54,1,first ask
+Ana (Advisor 1),2027-05,3,A1-C060,328881.68,81,2,follow-up
+Ana (Advisor 1),2027-05,3,A1-C023,360563.4,77,2,follow-up
+Ana (Advisor 1),2027-05,3,A1-C095,549510.07,57,1,first ask
+Ana (Advisor 1),2027-05,4,A1-C106,329889.0,80,2,follow-up
+Ana (Advisor 1),2027-05,4,A1-C178,370639.32,76,2,follow-up
+Ana (Advisor 1),2027-05,4,A1-C111,504383.17,60,1,first ask
+Ana (Advisor 1),2027-05,4,A1-C182,585269.49,56,1,first ask
+Ana (Advisor 1),2027-06,1,A1-C001,374191.39,75,2,follow-up
+Ana (Advisor 1),2027-06,1,A1-C082,402403.84,71,2,follow-up
+Ana (Advisor 1),2027-06,1,A1-C187,626501.23,51,1,first ask
+Ana (Advisor 1),2027-06,1,A1-C110,645345.55,47,1,first ask
+Ana (Advisor 1),2027-06,2,A1-C161,394197.27,74,2,follow-up
+Ana (Advisor 1),2027-06,2,A1-C232,404297.26,70,2,follow-up
+Ana (Advisor 1),2027-06,2,A1-C055,628533.78,50,1,first ask
+Ana (Advisor 1),2027-06,2,A1-C167,674257.43,46,1,first ask
+Ana (Advisor 1),2027-06,3,A1-C233,395492.34,73,2,follow-up
+Ana (Advisor 1),2027-06,3,A1-C011,404745.46,69,2,follow-up
+Ana (Advisor 1),2027-06,3,A1-C057,615383.18,53,1,first ask
+Ana (Advisor 1),2027-06,3,A1-C075,634067.99,49,1,first ask
+Ana (Advisor 1),2027-06,4,A1-C097,399206.56,72,2,follow-up
+Ana (Advisor 1),2027-06,4,A1-C091,616325.54,52,1,first ask
+Ana (Advisor 1),2027-06,4,A1-C015,639137.9,48,1,first ask
+Ana (Advisor 1),2027-07,1,A1-C012,288233.28,91,3,follow-up
+Ana (Advisor 1),2027-07,1,A1-C062,296863.75,87,3,follow-up
+Ana (Advisor 1),2027-07,1,A1-C188,419042.05,67,2,follow-up
+Ana (Advisor 1),2027-07,1,A1-C107,486398.8,63,2,follow-up
+Ana (Advisor 1),2027-07,1,A1-C050,699601.95,43,1,first ask
+Ana (Advisor 1),2027-07,1,A1-C196,767823.53,39,1,first ask
+Ana (Advisor 1),2027-07,2,A1-C040,290204.98,90,3,follow-up
+Ana (Advisor 1),2027-07,2,A1-C132,298343.36,86,3,follow-up
+Ana (Advisor 1),2027-07,2,A1-C225,432799.44,66,2,follow-up
+Ana (Advisor 1),2027-07,2,A1-C202,487002.48,62,2,follow-up
+Ana (Advisor 1),2027-07,2,A1-C131,715583.92,42,1,first ask
+Ana (Advisor 1),2027-07,2,A1-C211,776730.16,38,1,first ask
+Ana (Advisor 1),2027-07,3,A1-C029,291321.67,89,3,follow-up
+Ana (Advisor 1),2027-07,3,A1-C024,308917.7,85,3,follow-up
+Ana (Advisor 1),2027-07,3,A1-C171,461932.85,65,2,follow-up
+Ana (Advisor 1),2027-07,3,A1-C223,494788.48,61,2,follow-up
+Ana (Advisor 1),2027-07,3,A1-C241,681827.86,45,1,first ask
+Ana (Advisor 1),2027-07,3,A1-C195,717956.54,41,1,first ask
+Ana (Advisor 1),2027-07,4,A1-C047,293708.82,88,3,follow-up
+Ana (Advisor 1),2027-07,4,A1-C102,311977.85,84,3,follow-up
+Ana (Advisor 1),2027-07,4,A1-C125,408011.21,68,2,follow-up
+Ana (Advisor 1),2027-07,4,A1-C010,484320.89,64,2,follow-up
+Ana (Advisor 1),2027-07,4,A1-C129,694406.76,44,1,first ask
+Ana (Advisor 1),2027-07,4,A1-C208,753147.54,40,1,first ask
+Ana (Advisor 1),2027-08,1,A1-C119,324299.64,83,3,follow-up
+Ana (Advisor 1),2027-08,1,A1-C214,354785.93,79,3,follow-up
+Ana (Advisor 1),2027-08,1,A1-C194,519571.33,59,2,follow-up
+Ana (Advisor 1),2027-08,1,A1-C070,598711.91,55,2,follow-up
+Ana (Advisor 1),2027-08,1,A1-C201,800140.29,35,1,first ask
+Ana (Advisor 1),2027-08,1,A1-C066,841168.62,31,1,first ask
+Ana (Advisor 1),2027-08,2,A1-C230,325467.17,82,3,follow-up
+Ana (Advisor 1),2027-08,2,A1-C116,355044.7,78,3,follow-up
+Ana (Advisor 1),2027-08,2,A1-C053,544567.48,58,2,follow-up
+Ana (Advisor 1),2027-08,2,A1-C089,603732.0,54,2,follow-up
+Ana (Advisor 1),2027-08,2,A1-C203,813094.0,34,1,first ask
+Ana (Advisor 1),2027-08,3,A1-C060,328881.68,81,3,follow-up
+Ana (Advisor 1),2027-08,3,A1-C023,360563.4,77,3,follow-up
+Ana (Advisor 1),2027-08,3,A1-C095,549510.07,57,2,follow-up
+Ana (Advisor 1),2027-08,3,A1-C127,783979.15,37,1,first ask
+Ana (Advisor 1),2027-08,3,A1-C037,825003.18,33,1,first ask
+Ana (Advisor 1),2027-08,4,A1-C106,329889.0,80,3,follow-up
+Ana (Advisor 1),2027-08,4,A1-C178,370639.32,76,3,follow-up
+Ana (Advisor 1),2027-08,4,A1-C111,504383.17,60,2,follow-up
+Ana (Advisor 1),2027-08,4,A1-C182,585269.49,56,2,follow-up
+Ana (Advisor 1),2027-08,4,A1-C046,797616.21,36,1,first ask
+Ana (Advisor 1),2027-08,4,A1-C236,828924.54,32,1,first ask
+Ana (Advisor 1),2027-09,1,A1-C001,374191.39,75,3,follow-up
+Ana (Advisor 1),2027-09,1,A1-C082,402403.84,71,3,follow-up
+Ana (Advisor 1),2027-09,1,A1-C187,626501.23,51,2,follow-up
+Ana (Advisor 1),2027-09,1,A1-C110,645345.55,47,2,follow-up
+Ana (Advisor 1),2027-09,1,A1-C192,921649.08,27,1,first ask
+Ana (Advisor 1),2027-09,1,A1-C140,1101637.56,23,1,first ask
+Ana (Advisor 1),2027-09,2,A1-C161,394197.27,74,3,follow-up
+Ana (Advisor 1),2027-09,2,A1-C232,404297.26,70,3,follow-up
+Ana (Advisor 1),2027-09,2,A1-C055,628533.78,50,2,follow-up
+Ana (Advisor 1),2027-09,2,A1-C167,674257.43,46,2,follow-up
+Ana (Advisor 1),2027-09,2,A1-C197,867251.15,30,1,first ask
+Ana (Advisor 1),2027-09,2,A1-C118,928667.7,26,1,first ask
+Ana (Advisor 1),2027-09,3,A1-C233,395492.34,73,3,follow-up
+Ana (Advisor 1),2027-09,3,A1-C011,404745.46,69,3,follow-up
+Ana (Advisor 1),2027-09,3,A1-C057,615383.18,53,2,follow-up
+Ana (Advisor 1),2027-09,3,A1-C075,634067.99,49,2,follow-up
+Ana (Advisor 1),2027-09,3,A1-C191,900838.8,29,1,first ask
+Ana (Advisor 1),2027-09,3,A1-C093,1034663.47,25,1,first ask
+Ana (Advisor 1),2027-09,4,A1-C097,399206.56,72,3,follow-up
+Ana (Advisor 1),2027-09,4,A1-C091,616325.54,52,2,follow-up
+Ana (Advisor 1),2027-09,4,A1-C015,639137.9,48,2,follow-up
+Ana (Advisor 1),2027-09,4,A1-C148,920995.46,28,1,first ask
+Ana (Advisor 1),2027-09,4,A1-C034,1046989.37,24,1,first ask
+Ana (Advisor 1),2027-10,1,A1-C012,288233.28,91,4,follow-up
+Ana (Advisor 1),2027-10,1,A1-C062,296863.75,87,4,follow-up
+Ana (Advisor 1),2027-10,1,A1-C188,419042.05,67,3,follow-up
+Ana (Advisor 1),2027-10,1,A1-C107,486398.8,63,3,follow-up
+Ana (Advisor 1),2027-10,1,A1-C050,699601.95,43,2,follow-up
+Ana (Advisor 1),2027-10,1,A1-C196,767823.53,39,2,follow-up
+Ana (Advisor 1),2027-10,1,A1-C186,1223838.06,19,1,first ask
+Ana (Advisor 1),2027-10,2,A1-C040,290204.98,90,4,follow-up
+Ana (Advisor 1),2027-10,2,A1-C132,298343.36,86,4,follow-up
+Ana (Advisor 1),2027-10,2,A1-C225,432799.44,66,3,follow-up
+Ana (Advisor 1),2027-10,2,A1-C202,487002.48,62,3,follow-up
+Ana (Advisor 1),2027-10,2,A1-C131,715583.92,42,2,follow-up
+Ana (Advisor 1),2027-10,2,A1-C211,776730.16,38,2,follow-up
+Ana (Advisor 1),2027-10,2,A1-C067,1173223.81,22,1,first ask
+Ana (Advisor 1),2027-10,2,A1-C134,1349935.01,18,1,first ask
+Ana (Advisor 1),2027-10,3,A1-C029,291321.67,89,4,follow-up
+Ana (Advisor 1),2027-10,3,A1-C024,308917.7,85,4,follow-up
+Ana (Advisor 1),2027-10,3,A1-C171,461932.85,65,3,follow-up
+Ana (Advisor 1),2027-10,3,A1-C223,494788.48,61,3,follow-up
+Ana (Advisor 1),2027-10,3,A1-C241,681827.86,45,2,follow-up
+Ana (Advisor 1),2027-10,3,A1-C195,717956.54,41,2,follow-up
+Ana (Advisor 1),2027-10,3,A1-C245,1188123.06,21,1,first ask
+Ana (Advisor 1),2027-10,3,A1-C074,1364346.91,17,1,first ask
+Ana (Advisor 1),2027-10,4,A1-C047,293708.82,88,4,follow-up
+Ana (Advisor 1),2027-10,4,A1-C102,311977.85,84,4,follow-up
+Ana (Advisor 1),2027-10,4,A1-C125,408011.21,68,3,follow-up
+Ana (Advisor 1),2027-10,4,A1-C010,484320.89,64,3,follow-up
+Ana (Advisor 1),2027-10,4,A1-C129,694406.76,44,2,follow-up
+Ana (Advisor 1),2027-10,4,A1-C208,753147.54,40,2,follow-up
+Ana (Advisor 1),2027-10,4,A1-C088,1206807.13,20,1,first ask
+Ana (Advisor 1),2027-10,4,A1-C146,1364446.99,16,1,first ask
+Ana (Advisor 1),2027-11,1,A1-C119,324299.64,83,4,follow-up
+Ana (Advisor 1),2027-11,1,A1-C214,354785.93,79,4,follow-up
+Ana (Advisor 1),2027-11,1,A1-C194,519571.33,59,3,follow-up
+Ana (Advisor 1),2027-11,1,A1-C070,598711.91,55,3,follow-up
+Ana (Advisor 1),2027-11,1,A1-C201,800140.29,35,2,follow-up
+Ana (Advisor 1),2027-11,1,A1-C066,841168.62,31,2,follow-up
+Ana (Advisor 1),2027-11,1,A1-C252,1512874.43,15,1,first ask
+Ana (Advisor 1),2027-11,1,A1-C162,1671168.54,11,1,first ask
+Ana (Advisor 1),2027-11,2,A1-C230,325467.17,82,4,follow-up
+Ana (Advisor 1),2027-11,2,A1-C116,355044.7,78,4,follow-up
+Ana (Advisor 1),2027-11,2,A1-C053,544567.48,58,3,follow-up
+Ana (Advisor 1),2027-11,2,A1-C089,603732.0,54,3,follow-up
+Ana (Advisor 1),2027-11,2,A1-C203,813094.0,34,2,follow-up
+Ana (Advisor 1),2027-11,2,A1-C176,1516907.38,14,1,first ask
+Ana (Advisor 1),2027-11,2,A1-C058,1743180.19,10,1,first ask
+Ana (Advisor 1),2027-11,3,A1-C060,328881.68,81,4,follow-up
+Ana (Advisor 1),2027-11,3,A1-C023,360563.4,77,4,follow-up
+Ana (Advisor 1),2027-11,3,A1-C095,549510.07,57,3,follow-up
+Ana (Advisor 1),2027-11,3,A1-C127,783979.15,37,2,follow-up
+Ana (Advisor 1),2027-11,3,A1-C037,825003.18,33,2,follow-up
+Ana (Advisor 1),2027-11,3,A1-C007,1526528.53,13,1,first ask
+Ana (Advisor 1),2027-11,3,A1-C135,1750690.53,9,1,first ask
+Ana (Advisor 1),2027-11,4,A1-C106,329889.0,80,4,follow-up
+Ana (Advisor 1),2027-11,4,A1-C178,370639.32,76,4,follow-up
+Ana (Advisor 1),2027-11,4,A1-C111,504383.17,60,3,follow-up
+Ana (Advisor 1),2027-11,4,A1-C182,585269.49,56,3,follow-up
+Ana (Advisor 1),2027-11,4,A1-C046,797616.21,36,2,follow-up
+Ana (Advisor 1),2027-11,4,A1-C236,828924.54,32,2,follow-up
+Ana (Advisor 1),2027-11,4,A1-C044,1565362.24,12,1,first ask
+Ana (Advisor 1),2027-11,4,A1-C205,1854670.45,8,1,first ask
+Ana (Advisor 1),2027-12,1,A1-C001,374191.39,75,4,follow-up
+Ana (Advisor 1),2027-12,1,A1-C082,402403.84,71,4,follow-up
+Ana (Advisor 1),2027-12,1,A1-C187,626501.23,51,3,follow-up
+Ana (Advisor 1),2027-12,1,A1-C110,645345.55,47,3,follow-up
+Ana (Advisor 1),2027-12,1,A1-C192,921649.08,27,2,follow-up
+Ana (Advisor 1),2027-12,1,A1-C140,1101637.56,23,2,follow-up
+Ana (Advisor 1),2027-12,1,A1-C199,1932702.27,7,1,first ask
+Ana (Advisor 1),2027-12,1,A1-C049,3722025.38,3,1,first ask
+Ana (Advisor 1),2027-12,2,A1-C161,394197.27,74,4,follow-up
+Ana (Advisor 1),2027-12,2,A1-C232,404297.26,70,4,follow-up
+Ana (Advisor 1),2027-12,2,A1-C055,628533.78,50,3,follow-up
+Ana (Advisor 1),2027-12,2,A1-C167,674257.43,46,3,follow-up
+Ana (Advisor 1),2027-12,2,A1-C197,867251.15,30,2,follow-up
+Ana (Advisor 1),2027-12,2,A1-C118,928667.7,26,2,follow-up
+Ana (Advisor 1),2027-12,2,A1-C079,1955156.67,6,1,first ask
+Ana (Advisor 1),2027-12,2,A1-C234,3848459.63,2,1,first ask
+Ana (Advisor 1),2027-12,3,A1-C233,395492.34,73,4,follow-up
+Ana (Advisor 1),2027-12,3,A1-C011,404745.46,69,4,follow-up
+Ana (Advisor 1),2027-12,3,A1-C057,615383.18,53,3,follow-up
+Ana (Advisor 1),2027-12,3,A1-C075,634067.99,49,3,follow-up
+Ana (Advisor 1),2027-12,3,A1-C191,900838.8,29,2,follow-up
+Ana (Advisor 1),2027-12,3,A1-C093,1034663.47,25,2,follow-up
+Ana (Advisor 1),2027-12,3,A1-C158,2331899.87,5,1,first ask
+Ana (Advisor 1),2027-12,3,A1-C103,5176489.3,1,1,first ask
+Ana (Advisor 1),2027-12,4,A1-C097,399206.56,72,4,follow-up
+Ana (Advisor 1),2027-12,4,A1-C091,616325.54,52,3,follow-up
+Ana (Advisor 1),2027-12,4,A1-C015,639137.9,48,3,follow-up
+Ana (Advisor 1),2027-12,4,A1-C148,920995.46,28,2,follow-up
+Ana (Advisor 1),2027-12,4,A1-C034,1046989.37,24,2,follow-up
+Ana (Advisor 1),2027-12,4,A1-C204,3159351.72,4,1,first ask
+Bruno (Advisor 2),2027-01,1,A2-C176,303325.48,69,1,first ask
+Bruno (Advisor 2),2027-01,1,A2-C025,316765.88,65,1,first ask
+Bruno (Advisor 2),2027-01,2,A2-C166,306521.67,68,1,first ask
+Bruno (Advisor 2),2027-01,2,A2-C189,330472.4,64,1,first ask
+Bruno (Advisor 2),2027-01,3,A2-C107,310259.58,67,1,first ask
+Bruno (Advisor 2),2027-01,4,A2-C045,311888.74,66,1,first ask
+Bruno (Advisor 2),2027-02,1,A2-C001,335062.5,61,1,first ask
+Bruno (Advisor 2),2027-02,2,A2-C194,342816.83,60,1,first ask
+Bruno (Advisor 2),2027-02,3,A2-C029,332119.25,63,1,first ask
+Bruno (Advisor 2),2027-02,3,A2-C157,342827.61,59,1,first ask
+Bruno (Advisor 2),2027-02,4,A2-C021,334833.86,62,1,first ask
+Bruno (Advisor 2),2027-02,4,A2-C175,343610.0,58,1,first ask
+Bruno (Advisor 2),2027-03,1,A2-C182,347082.15,57,1,first ask
+Bruno (Advisor 2),2027-03,1,A2-C051,394150.17,53,1,first ask
+Bruno (Advisor 2),2027-03,2,A2-C105,347502.19,56,1,first ask
+Bruno (Advisor 2),2027-03,2,A2-C199,416002.35,52,1,first ask
+Bruno (Advisor 2),2027-03,3,A2-C151,350363.83,55,1,first ask
+Bruno (Advisor 2),2027-03,4,A2-C183,366507.47,54,1,first ask
+Bruno (Advisor 2),2027-04,1,A2-C176,303325.48,69,2,follow-up
+Bruno (Advisor 2),2027-04,1,A2-C025,316765.88,65,2,follow-up
+Bruno (Advisor 2),2027-04,1,A2-C071,421255.11,49,1,first ask
+Bruno (Advisor 2),2027-04,2,A2-C166,306521.67,68,2,follow-up
+Bruno (Advisor 2),2027-04,2,A2-C189,330472.4,64,2,follow-up
+Bruno (Advisor 2),2027-04,2,A2-C026,424447.74,48,1,first ask
+Bruno (Advisor 2),2027-04,3,A2-C107,310259.58,67,2,follow-up
+Bruno (Advisor 2),2027-04,3,A2-C094,417251.25,51,1,first ask
+Bruno (Advisor 2),2027-04,3,A2-C188,447118.61,47,1,first ask
+Bruno (Advisor 2),2027-04,4,A2-C045,311888.74,66,2,follow-up
+Bruno (Advisor 2),2027-04,4,A2-C184,419445.21,50,1,first ask
+Bruno (Advisor 2),2027-05,1,A2-C001,335062.5,61,2,follow-up
+Bruno (Advisor 2),2027-05,1,A2-C181,465481.77,45,1,first ask
+Bruno (Advisor 2),2027-05,1,A2-C191,516775.49,41,1,first ask
+Bruno (Advisor 2),2027-05,2,A2-C194,342816.83,60,2,follow-up
+Bruno (Advisor 2),2027-05,2,A2-C033,467609.42,44,1,first ask
+Bruno (Advisor 2),2027-05,3,A2-C029,332119.25,63,2,follow-up
+Bruno (Advisor 2),2027-05,3,A2-C157,342827.61,59,2,follow-up
+Bruno (Advisor 2),2027-05,3,A2-C013,500728.32,43,1,first ask
+Bruno (Advisor 2),2027-05,4,A2-C021,334833.86,62,2,follow-up
+Bruno (Advisor 2),2027-05,4,A2-C175,343610.0,58,2,follow-up
+Bruno (Advisor 2),2027-05,4,A2-C099,448412.72,46,1,first ask
+Bruno (Advisor 2),2027-05,4,A2-C121,508979.15,42,1,first ask
+Bruno (Advisor 2),2027-06,1,A2-C182,347082.15,57,2,follow-up
+Bruno (Advisor 2),2027-06,1,A2-C051,394150.17,53,2,follow-up
+Bruno (Advisor 2),2027-06,1,A2-C036,560482.16,37,1,first ask
+Bruno (Advisor 2),2027-06,2,A2-C105,347502.19,56,2,follow-up
+Bruno (Advisor 2),2027-06,2,A2-C199,416002.35,52,2,follow-up
+Bruno (Advisor 2),2027-06,2,A2-C179,526957.43,40,1,first ask
+Bruno (Advisor 2),2027-06,2,A2-C076,564418.05,36,1,first ask
+Bruno (Advisor 2),2027-06,3,A2-C151,350363.83,55,2,follow-up
+Bruno (Advisor 2),2027-06,3,A2-C097,549452.98,39,1,first ask
+Bruno (Advisor 2),2027-06,3,A2-C149,566629.15,35,1,first ask
+Bruno (Advisor 2),2027-06,4,A2-C183,366507.47,54,2,follow-up
+Bruno (Advisor 2),2027-06,4,A2-C074,552703.8,38,1,first ask
+Bruno (Advisor 2),2027-07,1,A2-C176,303325.48,69,3,follow-up
+Bruno (Advisor 2),2027-07,1,A2-C025,316765.88,65,3,follow-up
+Bruno (Advisor 2),2027-07,1,A2-C071,421255.11,49,2,follow-up
+Bruno (Advisor 2),2027-07,1,A2-C085,602433.06,33,1,first ask
+Bruno (Advisor 2),2027-07,1,A2-C115,756703.5,29,1,first ask
+Bruno (Advisor 2),2027-07,2,A2-C166,306521.67,68,3,follow-up
+Bruno (Advisor 2),2027-07,2,A2-C189,330472.4,64,3,follow-up
+Bruno (Advisor 2),2027-07,2,A2-C026,424447.74,48,2,follow-up
+Bruno (Advisor 2),2027-07,2,A2-C114,685302.05,32,1,first ask
+Bruno (Advisor 2),2027-07,3,A2-C107,310259.58,67,3,follow-up
+Bruno (Advisor 2),2027-07,3,A2-C094,417251.25,51,2,follow-up
+Bruno (Advisor 2),2027-07,3,A2-C188,447118.61,47,2,follow-up
+Bruno (Advisor 2),2027-07,3,A2-C019,730541.39,31,1,first ask
+Bruno (Advisor 2),2027-07,4,A2-C045,311888.74,66,3,follow-up
+Bruno (Advisor 2),2027-07,4,A2-C184,419445.21,50,2,follow-up
+Bruno (Advisor 2),2027-07,4,A2-C187,590807.16,34,1,first ask
+Bruno (Advisor 2),2027-07,4,A2-C032,741627.32,30,1,first ask
+Bruno (Advisor 2),2027-08,1,A2-C001,335062.5,61,3,follow-up
+Bruno (Advisor 2),2027-08,1,A2-C181,465481.77,45,2,follow-up
+Bruno (Advisor 2),2027-08,1,A2-C191,516775.49,41,2,follow-up
+Bruno (Advisor 2),2027-08,1,A2-C196,892383.9,25,1,first ask
+Bruno (Advisor 2),2027-08,2,A2-C194,342816.83,60,3,follow-up
+Bruno (Advisor 2),2027-08,2,A2-C033,467609.42,44,2,follow-up
+Bruno (Advisor 2),2027-08,2,A2-C129,756908.33,28,1,first ask
+Bruno (Advisor 2),2027-08,2,A2-C081,911768.3,24,1,first ask
+Bruno (Advisor 2),2027-08,3,A2-C029,332119.25,63,3,follow-up
+Bruno (Advisor 2),2027-08,3,A2-C157,342827.61,59,3,follow-up
+Bruno (Advisor 2),2027-08,3,A2-C013,500728.32,43,2,follow-up
+Bruno (Advisor 2),2027-08,3,A2-C067,791240.33,27,1,first ask
+Bruno (Advisor 2),2027-08,4,A2-C021,334833.86,62,3,follow-up
+Bruno (Advisor 2),2027-08,4,A2-C175,343610.0,58,3,follow-up
+Bruno (Advisor 2),2027-08,4,A2-C099,448412.72,46,2,follow-up
+Bruno (Advisor 2),2027-08,4,A2-C121,508979.15,42,2,follow-up
+Bruno (Advisor 2),2027-08,4,A2-C062,823316.85,26,1,first ask
+Bruno (Advisor 2),2027-09,1,A2-C182,347082.15,57,3,follow-up
+Bruno (Advisor 2),2027-09,1,A2-C051,394150.17,53,3,follow-up
+Bruno (Advisor 2),2027-09,1,A2-C036,560482.16,37,2,follow-up
+Bruno (Advisor 2),2027-09,1,A2-C193,977030.07,21,1,first ask
+Bruno (Advisor 2),2027-09,2,A2-C105,347502.19,56,3,follow-up
+Bruno (Advisor 2),2027-09,2,A2-C199,416002.35,52,3,follow-up
+Bruno (Advisor 2),2027-09,2,A2-C179,526957.43,40,2,follow-up
+Bruno (Advisor 2),2027-09,2,A2-C076,564418.05,36,2,follow-up
+Bruno (Advisor 2),2027-09,2,A2-C028,1003102.41,20,1,first ask
+Bruno (Advisor 2),2027-09,3,A2-C151,350363.83,55,3,follow-up
+Bruno (Advisor 2),2027-09,3,A2-C097,549452.98,39,2,follow-up
+Bruno (Advisor 2),2027-09,3,A2-C149,566629.15,35,2,follow-up
+Bruno (Advisor 2),2027-09,3,A2-C048,943437.43,23,1,first ask
+Bruno (Advisor 2),2027-09,3,A2-C123,1018367.94,19,1,first ask
+Bruno (Advisor 2),2027-09,4,A2-C183,366507.47,54,3,follow-up
+Bruno (Advisor 2),2027-09,4,A2-C074,552703.8,38,2,follow-up
+Bruno (Advisor 2),2027-09,4,A2-C022,966585.68,22,1,first ask
+Bruno (Advisor 2),2027-09,4,A2-C010,1049468.62,18,1,first ask
+Bruno (Advisor 2),2027-10,1,A2-C176,303325.48,69,4,follow-up
+Bruno (Advisor 2),2027-10,1,A2-C025,316765.88,65,4,follow-up
+Bruno (Advisor 2),2027-10,1,A2-C071,421255.11,49,3,follow-up
+Bruno (Advisor 2),2027-10,1,A2-C085,602433.06,33,2,follow-up
+Bruno (Advisor 2),2027-10,1,A2-C115,756703.5,29,2,follow-up
+Bruno (Advisor 2),2027-10,1,A2-C050,1063125.15,17,1,first ask
+Bruno (Advisor 2),2027-10,1,A2-C192,1212266.17,13,1,first ask
+Bruno (Advisor 2),2027-10,2,A2-C166,306521.67,68,4,follow-up
+Bruno (Advisor 2),2027-10,2,A2-C189,330472.4,64,4,follow-up
+Bruno (Advisor 2),2027-10,2,A2-C026,424447.74,48,3,follow-up
+Bruno (Advisor 2),2027-10,2,A2-C114,685302.05,32,2,follow-up
+Bruno (Advisor 2),2027-10,2,A2-C011,1081252.24,16,1,first ask
+Bruno (Advisor 2),2027-10,2,A2-C203,1393339.98,12,1,first ask
+Bruno (Advisor 2),2027-10,3,A2-C107,310259.58,67,4,follow-up
+Bruno (Advisor 2),2027-10,3,A2-C094,417251.25,51,3,follow-up
+Bruno (Advisor 2),2027-10,3,A2-C188,447118.61,47,3,follow-up
+Bruno (Advisor 2),2027-10,3,A2-C019,730541.39,31,2,follow-up
+Bruno (Advisor 2),2027-10,3,A2-C089,1112244.82,15,1,first ask
+Bruno (Advisor 2),2027-10,4,A2-C045,311888.74,66,4,follow-up
+Bruno (Advisor 2),2027-10,4,A2-C184,419445.21,50,3,follow-up
+Bruno (Advisor 2),2027-10,4,A2-C187,590807.16,34,2,follow-up
+Bruno (Advisor 2),2027-10,4,A2-C032,741627.32,30,2,follow-up
+Bruno (Advisor 2),2027-10,4,A2-C009,1121930.04,14,1,first ask
+Bruno (Advisor 2),2027-11,1,A2-C001,335062.5,61,4,follow-up
+Bruno (Advisor 2),2027-11,1,A2-C181,465481.77,45,3,follow-up
+Bruno (Advisor 2),2027-11,1,A2-C191,516775.49,41,3,follow-up
+Bruno (Advisor 2),2027-11,1,A2-C196,892383.9,25,2,follow-up
+Bruno (Advisor 2),2027-11,1,A2-C035,1542057.01,9,1,first ask
+Bruno (Advisor 2),2027-11,2,A2-C194,342816.83,60,4,follow-up
+Bruno (Advisor 2),2027-11,2,A2-C033,467609.42,44,3,follow-up
+Bruno (Advisor 2),2027-11,2,A2-C129,756908.33,28,2,follow-up
+Bruno (Advisor 2),2027-11,2,A2-C081,911768.3,24,2,follow-up
+Bruno (Advisor 2),2027-11,2,A2-C128,1623506.81,8,1,first ask
+Bruno (Advisor 2),2027-11,3,A2-C029,332119.25,63,4,follow-up
+Bruno (Advisor 2),2027-11,3,A2-C157,342827.61,59,4,follow-up
+Bruno (Advisor 2),2027-11,3,A2-C013,500728.32,43,3,follow-up
+Bruno (Advisor 2),2027-11,3,A2-C067,791240.33,27,2,follow-up
+Bruno (Advisor 2),2027-11,3,A2-C140,1427556.71,11,1,first ask
+Bruno (Advisor 2),2027-11,3,A2-C119,1635130.92,7,1,first ask
+Bruno (Advisor 2),2027-11,4,A2-C021,334833.86,62,4,follow-up
+Bruno (Advisor 2),2027-11,4,A2-C175,343610.0,58,4,follow-up
+Bruno (Advisor 2),2027-11,4,A2-C099,448412.72,46,3,follow-up
+Bruno (Advisor 2),2027-11,4,A2-C121,508979.15,42,3,follow-up
+Bruno (Advisor 2),2027-11,4,A2-C062,823316.85,26,2,follow-up
+Bruno (Advisor 2),2027-11,4,A2-C037,1532987.85,10,1,first ask
+Bruno (Advisor 2),2027-11,4,A2-C069,1889690.22,6,1,first ask
+Bruno (Advisor 2),2027-12,1,A2-C182,347082.15,57,4,follow-up
+Bruno (Advisor 2),2027-12,1,A2-C051,394150.17,53,4,follow-up
+Bruno (Advisor 2),2027-12,1,A2-C036,560482.16,37,3,follow-up
+Bruno (Advisor 2),2027-12,1,A2-C193,977030.07,21,2,follow-up
+Bruno (Advisor 2),2027-12,1,A2-C043,2131605.49,5,1,first ask
+Bruno (Advisor 2),2027-12,1,A2-C041,7679546.98,1,1,first ask
+Bruno (Advisor 2),2027-12,2,A2-C105,347502.19,56,4,follow-up
+Bruno (Advisor 2),2027-12,2,A2-C199,416002.35,52,4,follow-up
+Bruno (Advisor 2),2027-12,2,A2-C179,526957.43,40,3,follow-up
+Bruno (Advisor 2),2027-12,2,A2-C076,564418.05,36,3,follow-up
+Bruno (Advisor 2),2027-12,2,A2-C028,1003102.41,20,2,follow-up
+Bruno (Advisor 2),2027-12,2,A2-C103,3084314.42,4,1,first ask
+Bruno (Advisor 2),2027-12,3,A2-C151,350363.83,55,4,follow-up
+Bruno (Advisor 2),2027-12,3,A2-C097,549452.98,39,3,follow-up
+Bruno (Advisor 2),2027-12,3,A2-C149,566629.15,35,3,follow-up
+Bruno (Advisor 2),2027-12,3,A2-C048,943437.43,23,2,follow-up
+Bruno (Advisor 2),2027-12,3,A2-C123,1018367.94,19,2,follow-up
+Bruno (Advisor 2),2027-12,3,A2-C141,3107429.33,3,1,first ask
+Bruno (Advisor 2),2027-12,4,A2-C183,366507.47,54,4,follow-up
+Bruno (Advisor 2),2027-12,4,A2-C074,552703.8,38,3,follow-up
+Bruno (Advisor 2),2027-12,4,A2-C022,966585.68,22,2,follow-up
+Bruno (Advisor 2),2027-12,4,A2-C010,1049468.62,18,2,follow-up
+Bruno (Advisor 2),2027-12,4,A2-C109,3286419.39,2,1,first ask
+Carla (Advisor 3),2027-01,1,A3-C035,449094.63,50,1,first ask
+Carla (Advisor 3),2027-01,1,A3-C083,512943.75,46,1,first ask
+Carla (Advisor 3),2027-01,2,A3-C119,449981.57,49,1,first ask
+Carla (Advisor 3),2027-01,3,A3-C025,487162.55,48,1,first ask
+Carla (Advisor 3),2027-01,4,A3-C004,490157.67,47,1,first ask
+Carla (Advisor 3),2027-02,1,A3-C030,536727.45,42,1,first ask
+Carla (Advisor 3),2027-02,2,A3-C105,517949.86,45,1,first ask
+Carla (Advisor 3),2027-02,3,A3-C146,526472.74,44,1,first ask
+Carla (Advisor 3),2027-02,4,A3-C169,529471.51,43,1,first ask
+Carla (Advisor 3),2027-03,1,A3-C126,586512.99,38,1,first ask
+Carla (Advisor 3),2027-03,2,A3-C099,566758.23,41,1,first ask
+Carla (Advisor 3),2027-03,3,A3-C002,576687.83,40,1,first ask
+Carla (Advisor 3),2027-03,4,A3-C172,586166.0,39,1,first ask
+Carla (Advisor 3),2027-04,1,A3-C035,449094.63,50,2,follow-up
+Carla (Advisor 3),2027-04,1,A3-C083,512943.75,46,2,follow-up
+Carla (Advisor 3),2027-04,1,A3-C036,628151.34,34,1,first ask
+Carla (Advisor 3),2027-04,2,A3-C119,449981.57,49,2,follow-up
+Carla (Advisor 3),2027-04,2,A3-C033,591326.99,37,1,first ask
+Carla (Advisor 3),2027-04,3,A3-C025,487162.55,48,2,follow-up
+Carla (Advisor 3),2027-04,3,A3-C098,612310.44,36,1,first ask
+Carla (Advisor 3),2027-04,4,A3-C004,490157.67,47,2,follow-up
+Carla (Advisor 3),2027-04,4,A3-C026,618786.73,35,1,first ask
+Carla (Advisor 3),2027-05,1,A3-C030,536727.45,42,2,follow-up
+Carla (Advisor 3),2027-05,1,A3-C069,648260.8,30,1,first ask
+Carla (Advisor 3),2027-05,2,A3-C105,517949.86,45,2,follow-up
+Carla (Advisor 3),2027-05,2,A3-C031,629705.47,33,1,first ask
+Carla (Advisor 3),2027-05,3,A3-C146,526472.74,44,2,follow-up
+Carla (Advisor 3),2027-05,3,A3-C122,640536.88,32,1,first ask
+Carla (Advisor 3),2027-05,4,A3-C169,529471.51,43,2,follow-up
+Carla (Advisor 3),2027-05,4,A3-C013,643654.85,31,1,first ask
+Carla (Advisor 3),2027-06,1,A3-C126,586512.99,38,2,follow-up
+Carla (Advisor 3),2027-06,1,A3-C154,720758.52,26,1,first ask
+Carla (Advisor 3),2027-06,2,A3-C099,566758.23,41,2,follow-up
+Carla (Advisor 3),2027-06,2,A3-C084,650294.53,29,1,first ask
+Carla (Advisor 3),2027-06,3,A3-C002,576687.83,40,2,follow-up
+Carla (Advisor 3),2027-06,3,A3-C020,653707.73,28,1,first ask
+Carla (Advisor 3),2027-06,4,A3-C172,586166.0,39,2,follow-up
+Carla (Advisor 3),2027-06,4,A3-C102,688559.81,27,1,first ask
+Carla (Advisor 3),2027-07,1,A3-C035,449094.63,50,3,follow-up
+Carla (Advisor 3),2027-07,1,A3-C083,512943.75,46,3,follow-up
+Carla (Advisor 3),2027-07,1,A3-C036,628151.34,34,2,follow-up
+Carla (Advisor 3),2027-07,1,A3-C149,937197.28,22,1,first ask
+Carla (Advisor 3),2027-07,2,A3-C119,449981.57,49,3,follow-up
+Carla (Advisor 3),2027-07,2,A3-C033,591326.99,37,2,follow-up
+Carla (Advisor 3),2027-07,2,A3-C168,734618.81,25,1,first ask
+Carla (Advisor 3),2027-07,2,A3-C047,1120858.2,21,1,first ask
+Carla (Advisor 3),2027-07,3,A3-C025,487162.55,48,3,follow-up
+Carla (Advisor 3),2027-07,3,A3-C098,612310.44,36,2,follow-up
+Carla (Advisor 3),2027-07,3,A3-C087,863620.39,24,1,first ask
+Carla (Advisor 3),2027-07,4,A3-C004,490157.67,47,3,follow-up
+Carla (Advisor 3),2027-07,4,A3-C026,618786.73,35,2,follow-up
+Carla (Advisor 3),2027-07,4,A3-C018,908347.87,23,1,first ask
+Carla (Advisor 3),2027-08,1,A3-C030,536727.45,42,3,follow-up
+Carla (Advisor 3),2027-08,1,A3-C069,648260.8,30,2,follow-up
+Carla (Advisor 3),2027-08,1,A3-C045,1292507.67,18,1,first ask
+Carla (Advisor 3),2027-08,2,A3-C105,517949.86,45,3,follow-up
+Carla (Advisor 3),2027-08,2,A3-C031,629705.47,33,2,follow-up
+Carla (Advisor 3),2027-08,2,A3-C128,1326546.56,17,1,first ask
+Carla (Advisor 3),2027-08,3,A3-C146,526472.74,44,3,follow-up
+Carla (Advisor 3),2027-08,3,A3-C122,640536.88,32,2,follow-up
+Carla (Advisor 3),2027-08,3,A3-C008,1152105.78,20,1,first ask
+Carla (Advisor 3),2027-08,4,A3-C169,529471.51,43,3,follow-up
+Carla (Advisor 3),2027-08,4,A3-C013,643654.85,31,2,follow-up
+Carla (Advisor 3),2027-08,4,A3-C024,1283806.41,19,1,first ask
+Carla (Advisor 3),2027-09,1,A3-C126,586512.99,38,3,follow-up
+Carla (Advisor 3),2027-09,1,A3-C154,720758.52,26,2,follow-up
+Carla (Advisor 3),2027-09,1,A3-C071,1753158.82,14,1,first ask
+Carla (Advisor 3),2027-09,2,A3-C099,566758.23,41,3,follow-up
+Carla (Advisor 3),2027-09,2,A3-C084,650294.53,29,2,follow-up
+Carla (Advisor 3),2027-09,2,A3-C094,1869407.9,13,1,first ask
+Carla (Advisor 3),2027-09,3,A3-C002,576687.83,40,3,follow-up
+Carla (Advisor 3),2027-09,3,A3-C020,653707.73,28,2,follow-up
+Carla (Advisor 3),2027-09,3,A3-C068,1489081.36,16,1,first ask
+Carla (Advisor 3),2027-09,4,A3-C172,586166.0,39,3,follow-up
+Carla (Advisor 3),2027-09,4,A3-C102,688559.81,27,2,follow-up
+Carla (Advisor 3),2027-09,4,A3-C100,1644140.72,15,1,first ask
+Carla (Advisor 3),2027-10,1,A3-C035,449094.63,50,4,follow-up
+Carla (Advisor 3),2027-10,1,A3-C083,512943.75,46,4,follow-up
+Carla (Advisor 3),2027-10,1,A3-C036,628151.34,34,3,follow-up
+Carla (Advisor 3),2027-10,1,A3-C149,937197.28,22,2,follow-up
+Carla (Advisor 3),2027-10,1,A3-C137,2269956.32,10,1,first ask
+Carla (Advisor 3),2027-10,2,A3-C119,449981.57,49,4,follow-up
+Carla (Advisor 3),2027-10,2,A3-C033,591326.99,37,3,follow-up
+Carla (Advisor 3),2027-10,2,A3-C168,734618.81,25,2,follow-up
+Carla (Advisor 3),2027-10,2,A3-C047,1120858.2,21,2,follow-up
+Carla (Advisor 3),2027-10,2,A3-C029,2513442.23,9,1,first ask
+Carla (Advisor 3),2027-10,3,A3-C025,487162.55,48,4,follow-up
+Carla (Advisor 3),2027-10,3,A3-C098,612310.44,36,3,follow-up
+Carla (Advisor 3),2027-10,3,A3-C087,863620.39,24,2,follow-up
+Carla (Advisor 3),2027-10,3,A3-C090,2037308.33,12,1,first ask
+Carla (Advisor 3),2027-10,4,A3-C004,490157.67,47,4,follow-up
+Carla (Advisor 3),2027-10,4,A3-C026,618786.73,35,3,follow-up
+Carla (Advisor 3),2027-10,4,A3-C018,908347.87,23,2,follow-up
+Carla (Advisor 3),2027-10,4,A3-C113,2129782.57,11,1,first ask
+Carla (Advisor 3),2027-11,1,A3-C030,536727.45,42,4,follow-up
+Carla (Advisor 3),2027-11,1,A3-C069,648260.8,30,3,follow-up
+Carla (Advisor 3),2027-11,1,A3-C045,1292507.67,18,2,follow-up
+Carla (Advisor 3),2027-11,1,A3-C048,3620065.46,6,1,first ask
+Carla (Advisor 3),2027-11,2,A3-C105,517949.86,45,4,follow-up
+Carla (Advisor 3),2027-11,2,A3-C031,629705.47,33,3,follow-up
+Carla (Advisor 3),2027-11,2,A3-C128,1326546.56,17,2,follow-up
+Carla (Advisor 3),2027-11,2,A3-C067,3623259.28,5,1,first ask
+Carla (Advisor 3),2027-11,3,A3-C146,526472.74,44,4,follow-up
+Carla (Advisor 3),2027-11,3,A3-C122,640536.88,32,3,follow-up
+Carla (Advisor 3),2027-11,3,A3-C008,1152105.78,20,2,follow-up
+Carla (Advisor 3),2027-11,3,A3-C066,3019756.35,8,1,first ask
+Carla (Advisor 3),2027-11,4,A3-C169,529471.51,43,4,follow-up
+Carla (Advisor 3),2027-11,4,A3-C013,643654.85,31,3,follow-up
+Carla (Advisor 3),2027-11,4,A3-C024,1283806.41,19,2,follow-up
+Carla (Advisor 3),2027-11,4,A3-C028,3358115.21,7,1,first ask
+Carla (Advisor 3),2027-12,1,A3-C126,586512.99,38,4,follow-up
+Carla (Advisor 3),2027-12,1,A3-C154,720758.52,26,3,follow-up
+Carla (Advisor 3),2027-12,1,A3-C071,1753158.82,14,2,follow-up
+Carla (Advisor 3),2027-12,1,A3-C017,7631760.2,2,1,first ask
+Carla (Advisor 3),2027-12,2,A3-C099,566758.23,41,4,follow-up
+Carla (Advisor 3),2027-12,2,A3-C084,650294.53,29,3,follow-up
+Carla (Advisor 3),2027-12,2,A3-C094,1869407.9,13,2,follow-up
+Carla (Advisor 3),2027-12,2,A3-C150,8048281.83,1,1,first ask
+Carla (Advisor 3),2027-12,3,A3-C002,576687.83,40,4,follow-up
+Carla (Advisor 3),2027-12,3,A3-C020,653707.73,28,3,follow-up
+Carla (Advisor 3),2027-12,3,A3-C068,1489081.36,16,2,follow-up
+Carla (Advisor 3),2027-12,3,A3-C021,4019849.52,4,1,first ask
+Carla (Advisor 3),2027-12,4,A3-C172,586166.0,39,4,follow-up
+Carla (Advisor 3),2027-12,4,A3-C102,688559.81,27,3,follow-up
+Carla (Advisor 3),2027-12,4,A3-C100,1644140.72,15,2,follow-up
+Carla (Advisor 3),2027-12,4,A3-C080,5432812.05,3,1,first ask
+Diego (Advisor 4),2027-01,1,A4-C030,462142.84,58,1,first ask
+Diego (Advisor 4),2027-01,1,A4-C179,494150.47,54,1,first ask
+Diego (Advisor 4),2027-01,2,A4-C060,466734.04,57,1,first ask
+Diego (Advisor 4),2027-01,3,A4-C130,478763.8,56,1,first ask
+Diego (Advisor 4),2027-01,4,A4-C045,488907.19,55,1,first ask
+Diego (Advisor 4),2027-02,1,A4-C017,553575.4,50,1,first ask
+Diego (Advisor 4),2027-02,2,A4-C095,538781.8,53,1,first ask
+Diego (Advisor 4),2027-02,2,A4-C035,588208.91,49,1,first ask
+Diego (Advisor 4),2027-02,3,A4-C051,542273.72,52,1,first ask
+Diego (Advisor 4),2027-02,4,A4-C100,549478.39,51,1,first ask
+Diego (Advisor 4),2027-03,1,A4-C026,612949.99,46,1,first ask
+Diego (Advisor 4),2027-03,2,A4-C003,655550.39,45,1,first ask
+Diego (Advisor 4),2027-03,3,A4-C090,602361.58,48,1,first ask
+Diego (Advisor 4),2027-03,3,A4-C028,675749.61,44,1,first ask
+Diego (Advisor 4),2027-03,4,A4-C031,603677.34,47,1,first ask
+Diego (Advisor 4),2027-04,1,A4-C030,462142.84,58,2,follow-up
+Diego (Advisor 4),2027-04,1,A4-C179,494150.47,54,2,follow-up
+Diego (Advisor 4),2027-04,1,A4-C128,687951.1,42,1,first ask
+Diego (Advisor 4),2027-04,2,A4-C060,466734.04,57,2,follow-up
+Diego (Advisor 4),2027-04,2,A4-C184,696640.07,41,1,first ask
+Diego (Advisor 4),2027-04,3,A4-C130,478763.8,56,2,follow-up
+Diego (Advisor 4),2027-04,3,A4-C164,720340.54,40,1,first ask
+Diego (Advisor 4),2027-04,4,A4-C045,488907.19,55,2,follow-up
+Diego (Advisor 4),2027-04,4,A4-C170,683404.69,43,1,first ask
+Diego (Advisor 4),2027-04,4,A4-C027,726168.19,39,1,first ask
+Diego (Advisor 4),2027-05,1,A4-C017,553575.4,50,2,follow-up
+Diego (Advisor 4),2027-05,1,A4-C156,728839.1,38,1,first ask
+Diego (Advisor 4),2027-05,1,A4-C134,808311.13,34,1,first ask
+Diego (Advisor 4),2027-05,2,A4-C095,538781.8,53,2,follow-up
+Diego (Advisor 4),2027-05,2,A4-C035,588208.91,49,2,follow-up
+Diego (Advisor 4),2027-05,2,A4-C020,744575.21,37,1,first ask
+Diego (Advisor 4),2027-05,3,A4-C051,542273.72,52,2,follow-up
+Diego (Advisor 4),2027-05,3,A4-C102,768676.67,36,1,first ask
+Diego (Advisor 4),2027-05,4,A4-C100,549478.39,51,2,follow-up
+Diego (Advisor 4),2027-05,4,A4-C122,803310.96,35,1,first ask
+Diego (Advisor 4),2027-06,1,A4-C026,612949.99,46,2,follow-up
+Diego (Advisor 4),2027-06,1,A4-C037,912032.8,30,1,first ask
+Diego (Advisor 4),2027-06,2,A4-C003,655550.39,45,2,follow-up
+Diego (Advisor 4),2027-06,2,A4-C107,821770.48,33,1,first ask
+Diego (Advisor 4),2027-06,3,A4-C090,602361.58,48,2,follow-up
+Diego (Advisor 4),2027-06,3,A4-C028,675749.61,44,2,follow-up
+Diego (Advisor 4),2027-06,3,A4-C121,825403.74,32,1,first ask
+Diego (Advisor 4),2027-06,4,A4-C031,603677.34,47,2,follow-up
+Diego (Advisor 4),2027-06,4,A4-C015,825788.19,31,1,first ask
+Diego (Advisor 4),2027-07,1,A4-C030,462142.84,58,3,follow-up
+Diego (Advisor 4),2027-07,1,A4-C179,494150.47,54,3,follow-up
+Diego (Advisor 4),2027-07,1,A4-C128,687951.1,42,2,follow-up
+Diego (Advisor 4),2027-07,1,A4-C033,1000563.45,26,1,first ask
+Diego (Advisor 4),2027-07,2,A4-C060,466734.04,57,3,follow-up
+Diego (Advisor 4),2027-07,2,A4-C184,696640.07,41,2,follow-up
+Diego (Advisor 4),2027-07,2,A4-C068,912600.73,29,1,first ask
+Diego (Advisor 4),2027-07,2,A4-C058,1001514.97,25,1,first ask
+Diego (Advisor 4),2027-07,3,A4-C130,478763.8,56,3,follow-up
+Diego (Advisor 4),2027-07,3,A4-C164,720340.54,40,2,follow-up
+Diego (Advisor 4),2027-07,3,A4-C118,970122.83,28,1,first ask
+Diego (Advisor 4),2027-07,4,A4-C045,488907.19,55,3,follow-up
+Diego (Advisor 4),2027-07,4,A4-C170,683404.69,43,2,follow-up
+Diego (Advisor 4),2027-07,4,A4-C027,726168.19,39,2,follow-up
+Diego (Advisor 4),2027-07,4,A4-C046,994804.26,27,1,first ask
+Diego (Advisor 4),2027-08,1,A4-C017,553575.4,50,3,follow-up
+Diego (Advisor 4),2027-08,1,A4-C156,728839.1,38,2,follow-up
+Diego (Advisor 4),2027-08,1,A4-C134,808311.13,34,2,follow-up
+Diego (Advisor 4),2027-08,1,A4-C052,1043453.5,22,1,first ask
+Diego (Advisor 4),2027-08,2,A4-C095,538781.8,53,3,follow-up
+Diego (Advisor 4),2027-08,2,A4-C035,588208.91,49,3,follow-up
+Diego (Advisor 4),2027-08,2,A4-C020,744575.21,37,2,follow-up
+Diego (Advisor 4),2027-08,2,A4-C013,1123794.51,21,1,first ask
+Diego (Advisor 4),2027-08,3,A4-C051,542273.72,52,3,follow-up
+Diego (Advisor 4),2027-08,3,A4-C102,768676.67,36,2,follow-up
+Diego (Advisor 4),2027-08,3,A4-C177,1020361.15,24,1,first ask
+Diego (Advisor 4),2027-08,3,A4-C148,1160095.31,20,1,first ask
+Diego (Advisor 4),2027-08,4,A4-C100,549478.39,51,3,follow-up
+Diego (Advisor 4),2027-08,4,A4-C122,803310.96,35,2,follow-up
+Diego (Advisor 4),2027-08,4,A4-C048,1028714.71,23,1,first ask
+Diego (Advisor 4),2027-09,1,A4-C026,612949.99,46,3,follow-up
+Diego (Advisor 4),2027-09,1,A4-C037,912032.8,30,2,follow-up
+Diego (Advisor 4),2027-09,1,A4-C135,1193407.46,18,1,first ask
+Diego (Advisor 4),2027-09,2,A4-C003,655550.39,45,3,follow-up
+Diego (Advisor 4),2027-09,2,A4-C107,821770.48,33,2,follow-up
+Diego (Advisor 4),2027-09,2,A4-C132,1218048.32,17,1,first ask
+Diego (Advisor 4),2027-09,3,A4-C090,602361.58,48,3,follow-up
+Diego (Advisor 4),2027-09,3,A4-C028,675749.61,44,3,follow-up
+Diego (Advisor 4),2027-09,3,A4-C121,825403.74,32,2,follow-up
+Diego (Advisor 4),2027-09,3,A4-C016,1266384.07,16,1,first ask
+Diego (Advisor 4),2027-09,4,A4-C031,603677.34,47,3,follow-up
+Diego (Advisor 4),2027-09,4,A4-C015,825788.19,31,2,follow-up
+Diego (Advisor 4),2027-09,4,A4-C114,1172922.11,19,1,first ask
+Diego (Advisor 4),2027-09,4,A4-C186,1527574.42,15,1,first ask
+Diego (Advisor 4),2027-10,1,A4-C030,462142.84,58,4,follow-up
+Diego (Advisor 4),2027-10,1,A4-C179,494150.47,54,4,follow-up
+Diego (Advisor 4),2027-10,1,A4-C128,687951.1,42,3,follow-up
+Diego (Advisor 4),2027-10,1,A4-C033,1000563.45,26,2,follow-up
+Diego (Advisor 4),2027-10,1,A4-C140,1820657.72,14,1,first ask
+Diego (Advisor 4),2027-10,1,A4-C096,2676820.76,10,1,first ask
+Diego (Advisor 4),2027-10,2,A4-C060,466734.04,57,4,follow-up
+Diego (Advisor 4),2027-10,2,A4-C184,696640.07,41,3,follow-up
+Diego (Advisor 4),2027-10,2,A4-C068,912600.73,29,2,follow-up
+Diego (Advisor 4),2027-10,2,A4-C058,1001514.97,25,2,follow-up
+Diego (Advisor 4),2027-10,2,A4-C088,2141267.04,13,1,first ask
+Diego (Advisor 4),2027-10,3,A4-C130,478763.8,56,4,follow-up
+Diego (Advisor 4),2027-10,3,A4-C164,720340.54,40,3,follow-up
+Diego (Advisor 4),2027-10,3,A4-C118,970122.83,28,2,follow-up
+Diego (Advisor 4),2027-10,3,A4-C023,2482583.63,12,1,first ask
+Diego (Advisor 4),2027-10,4,A4-C045,488907.19,55,4,follow-up
+Diego (Advisor 4),2027-10,4,A4-C170,683404.69,43,3,follow-up
+Diego (Advisor 4),2027-10,4,A4-C027,726168.19,39,3,follow-up
+Diego (Advisor 4),2027-10,4,A4-C046,994804.26,27,2,follow-up
+Diego (Advisor 4),2027-10,4,A4-C104,2621799.3,11,1,first ask
+Diego (Advisor 4),2027-11,1,A4-C017,553575.4,50,4,follow-up
+Diego (Advisor 4),2027-11,1,A4-C156,728839.1,38,3,follow-up
+Diego (Advisor 4),2027-11,1,A4-C134,808311.13,34,3,follow-up
+Diego (Advisor 4),2027-11,1,A4-C052,1043453.5,22,2,follow-up
+Diego (Advisor 4),2027-11,1,A4-C065,3826330.97,6,1,first ask
+Diego (Advisor 4),2027-11,2,A4-C095,538781.8,53,4,follow-up
+Diego (Advisor 4),2027-11,2,A4-C035,588208.91,49,4,follow-up
+Diego (Advisor 4),2027-11,2,A4-C020,744575.21,37,3,follow-up
+Diego (Advisor 4),2027-11,2,A4-C013,1123794.51,21,2,follow-up
+Diego (Advisor 4),2027-11,2,A4-C067,2752637.89,9,1,first ask
+Diego (Advisor 4),2027-11,2,A4-C159,3925754.0,5,1,first ask
+Diego (Advisor 4),2027-11,3,A4-C051,542273.72,52,4,follow-up
+Diego (Advisor 4),2027-11,3,A4-C102,768676.67,36,3,follow-up
+Diego (Advisor 4),2027-11,3,A4-C177,1020361.15,24,2,follow-up
+Diego (Advisor 4),2027-11,3,A4-C148,1160095.31,20,2,follow-up
+Diego (Advisor 4),2027-11,3,A4-C022,3061830.82,8,1,first ask
+Diego (Advisor 4),2027-11,4,A4-C100,549478.39,51,4,follow-up
+Diego (Advisor 4),2027-11,4,A4-C122,803310.96,35,3,follow-up
+Diego (Advisor 4),2027-11,4,A4-C048,1028714.71,23,2,follow-up
+Diego (Advisor 4),2027-11,4,A4-C131,3114112.62,7,1,first ask
+Diego (Advisor 4),2027-12,1,A4-C026,612949.99,46,4,follow-up
+Diego (Advisor 4),2027-12,1,A4-C037,912032.8,30,3,follow-up
+Diego (Advisor 4),2027-12,1,A4-C135,1193407.46,18,2,follow-up
+Diego (Advisor 4),2027-12,1,A4-C113,6741814.64,2,1,first ask
+Diego (Advisor 4),2027-12,2,A4-C003,655550.39,45,4,follow-up
+Diego (Advisor 4),2027-12,2,A4-C107,821770.48,33,3,follow-up
+Diego (Advisor 4),2027-12,2,A4-C132,1218048.32,17,2,follow-up
+Diego (Advisor 4),2027-12,2,A4-C163,7395325.62,1,1,first ask
+Diego (Advisor 4),2027-12,3,A4-C090,602361.58,48,4,follow-up
+Diego (Advisor 4),2027-12,3,A4-C028,675749.61,44,4,follow-up
+Diego (Advisor 4),2027-12,3,A4-C121,825403.74,32,3,follow-up
+Diego (Advisor 4),2027-12,3,A4-C016,1266384.07,16,2,follow-up
+Diego (Advisor 4),2027-12,3,A4-C018,5362349.2,4,1,first ask
+Diego (Advisor 4),2027-12,4,A4-C031,603677.34,47,4,follow-up
+Diego (Advisor 4),2027-12,4,A4-C015,825788.19,31,3,follow-up
+Diego (Advisor 4),2027-12,4,A4-C114,1172922.11,19,2,follow-up
+Diego (Advisor 4),2027-12,4,A4-C186,1527574.42,15,2,follow-up
+Diego (Advisor 4),2027-12,4,A4-C160,5646836.43,3,1,first ask
